@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kita Berakhir Tanpa Salah</title>
+    <style>
+        body {
+            margin: 0;
+            background: #000;
+            font-family: Arial;
+            color: white;
+        }
+
+        .wrapper {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: stretch; /* FIX UTAMA */
+            height: 100vh;
+        }
+
+        .slide-img {
+            width: 100%;
+            height: 100%;
+            min-height: 100vh; /* FIX UTAMA */
+        }
+
+        .left, .right {
+            background-image: url("https://www.rainforest-alliance.org/wp-content/uploads/2021/06/capybara-square-1.jpg.optimal.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content {
+            max-width: 600px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .tombol-warna {
+            background-color: red;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            margin-top: 20px;
+            cursor: ak-47;
+        }
+
+        .tombol-warna:active {
+            background-color: blue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <div class="slide-img left"></div>
+
+        <div class="content">
+            <h1><b>Kita Berakhir Tanpa Salah</b></h1>
+            <p>Gue lagi belajar coding dari nol, dan ini langkah pertama gue karena gw pengen nyenengin seseorang supaya buka website gw bisa liat segalanya gtu lohh</p>
+            <b>Ini sebenernya teks tebal, tapi klo ga keliatan ya derita lo pada</b> <br>
+            <i>Kalo ini teks miring, lu keliatan ga? ga kan yawdah bodo amat</i> <br>
+            <u>Ini garis bawah, garis keturunan belum ada gw</u> <br><br>
+
+            <button class="tombol-warna" onclick="haloBro()">Klik gw kalo kalen punya nyali</button>
+        </div>
+
+        <div class="slide-img right"></div>
+
+    </div>
+
+    <script>
+        function haloBro() {
+            let audio = new Audio("https://www.myinstants.com/media/sounds/anime-wow-sound-effect.mp3");
+            audio.play()
+                .then(() => alert("Kepencet ya bro? aowkaowkao"))
+                .catch(err => alert("Suara diblokir browser"));
+        }
+    </script>
+
+</body>
+</html>
