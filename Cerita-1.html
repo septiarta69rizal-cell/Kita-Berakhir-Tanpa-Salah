@@ -1,0 +1,103 @@
+<html>
+<head>
+    <title>Cerita 1 (Kita Berakhir Tanpa Salah)</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: white;
+            font-family: Arial;
+        }
+
+        .navbar {
+            width: 100%;
+            height: 60px;
+            background: #8B0000;
+            border-bottom: 2px solid #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 30px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-left a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            transition: 0.25s;
+        }
+
+        .nav-left a:hover {
+            color: yellow;
+            text-shadow: 0 0 10px #ffd700;
+        }
+
+        /* wrapper sama seperti halaman utama */
+        .wrapper {
+            display: grid;
+            grid-template-columns: 200px auto 200px;
+            height: calc(100vh - 60px);
+        }
+
+        .side-img {
+            background-image: url("https://www.rainforest-alliance.org/wp-content/uploads/2021/06/capybara-square-1.jpg.optimal.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100%;
+            width: 100%;
+        }
+
+        .content {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 40px 30px;
+            overflow-y: auto;
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="index.html">Beranda</a>
+            <a href="#">Tentang Kami</a>
+            <a href="#">Media Sosial</a>
+            <a href="#">Kritik & Saran</a>
+        </div>
+    </nav>
+
+    <!-- BAGIAN KOTAK KIRI – KONTEN – KOTAK KANAN -->
+    <div class="wrapper">
+        <div class="side-img"></div>
+
+        <div class="content">
+            <h1 style="text-align:center; color:#8B0000;">Kita Berakhir Tanpa Salah</h1>
+
+            <p style="font-size:18px; line-height:1.6; text-align:justify;">
+                Kita Berakhir Tanpa Salah
+	Hi, Gw Rizal, mahasiswa angkatan ke 2 yang tengah kuliah boleh dibayarin nyokap gw, gw kuliah semasa penyakit Covid – 19 menyerang negara dan bumi yang gw pijak sekarang, virus yang mengubah semua sudut pandang terkait seluruh aspek kehidupan, mulai dari pendidikan yang mewajibkan pembelajaran Daring sampai pekerjaan yang memaksa orang untuk WFH. 
+	Gw kuliah sebagai mahasiswa yang kurang mencolok, menengah dalam pengetahuan ke teknik sipilan, tapi gw jago dalam beberapa software yang mendukung kontruksi seperti media gambar dan perhitungan perkuatan struktur bangunan. Sampai tiba keahlian itu bisa gw manfaatkan sebagai penjoki tugas temen-temen kelas dan sebagai tutor adik tingkat. Dari situlah aku bertemu salah satu adik tingkat gw yang gw pun ngga sadar kalau dia bakal jadi cewe yang selalu gw banggain dan menjadi salah satu orang yang sangat mempengaruhi hidup gw.
+	Nathaniela Ambar Pradita, panggil saja si Ela, mahasiswa angkatan ke 3 yang ada di kampus gw, cewe cantik dengan gaya rambut pendeknya dan berkacamata. Dia sahabat temen gw 
+
+            </p>
+
+            <button 
+                onclick="window.location.href='index.html'"
+                style="background:#8B0000; color:white; padding:10px 20px; border:none; border-radius:6px; cursor:pointer; margin-top:20px;">
+                Kembali ke Menu
+            </button>
+        </div>
+
+        <div class="side-img"></div>
+    </div>
+
+</body>
+</html>

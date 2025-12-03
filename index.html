@@ -1,39 +1,85 @@
-<!DOCTYPE html>
 <html>
 <head>
-    <title>Kita Berakhir Tanpa Salah</title>
+    <title>2001 - End (Until Lamb Become Lion)</title>
+
     <style>
         body {
             margin: 0;
-            background: #000;
+            background: #ffff;
             font-family: Arial;
-            color: white;
+        }
+
+        .navbar {
+            width: 100%;
+            height: 60px;
+            background: #8B0000;
+            border-bottom: 2px solid #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 30px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-left a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            transition: 0.25s;
+        }
+
+        .nav-left a:hover {
+            color: yellow;
+            text-shadow: 0 0 10px #ffd700;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 100px;
+        }
+
+        .icon {
+            font-size: 22px;
+            cursor: pointer;
+            transition: 0.25s;
+        }
+
+        .icon:hover {
+            transform: scale(1.2)
         }
 
         .wrapper {
             display: grid;
-            grid-template-columns: 1fr auto 1fr;
-            align-items: stretch; /* FIX UTAMA */
-            height: 100vh;
-        }
+            grid-template-columns: 200px auto 200px;
+            height: calc(100vh - 60px);
+        } 
 
-        .slide-img {
-            width: 100%;
-            height: 100%;
-            min-height: 100vh; /* FIX UTAMA */
-        }
-
-        .left, .right {
+        .side-img {
             background-image: url("https://www.rainforest-alliance.org/wp-content/uploads/2021/06/capybara-square-1.jpg.optimal.jpg");
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
+            height: 100%;
+            width: 100%;
         }
 
         .content {
             max-width: 600px;
+            margin: 0 auto;
+            padding: 25px;
             text-align: center;
-            padding: 20px;
+        }
+
+        .button-group {
+            display: grid;
+            grid-template-columns: repeat(2, auto);
+            gap: 100px;
+            justify-content: center;
+            margin-top: 20px;
         }
 
         .tombol-warna {
@@ -42,8 +88,9 @@
             padding: 10px 20px;
             border: none;
             border-radius: 8px;
-            margin-top: 20px;
-            cursor: ak-47;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
         }
 
         .tombol-warna:active {
@@ -53,31 +100,43 @@
 </head>
 
 <body>
-
-    <div class="wrapper">
-
-        <div class="slide-img left"></div>
-
-        <div class="content">
-            <h1><b>Kita Berakhir Tanpa Salah</b></h1>
-            <p>Gue lagi belajar coding dari nol, dan ini langkah pertama gue karena gw pengen nyenengin seseorang supaya buka website gw bisa liat segalanya gtu lohh</p>
-            <b>Ini sebenernya teks tebal, tapi klo ga keliatan ya derita lo pada</b> <br>
-            <i>Kalo ini teks miring, lu keliatan ga? ga kan yawdah bodo amat</i> <br>
-            <u>Ini garis bawah, garis keturunan belum ada gw</u> <br><br>
-
-            <button class="tombol-warna" onclick="haloBro()">Klik gw kalo kalen punya nyali</button>
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="#">Beranda</a>
+            <a href="#">Tentang Kami</a>
+            <a href="#">Media Sosial</a>
+            <a href="#">Kritik & Saran</a>
         </div>
 
-        <div class="slide-img right"></div>
+        <div class="nav-right">
+            <span class="icon">☰</span>
+            <span class="icon">🔍</span>
+        </div>
+    </nav>
 
+    <div class="wrapper">
+        <div class="side-img"></div>
+
+        <div class="content">
+            <h1>Kita Berakhir Tanpa Salah</h1>
+
+            <div class="button-group">
+                <button class="tombol-warna" onclick="window.location.href='Cerita-1.html'">
+                     Kita Berpisah Tanpa Salah
+                </button>
+
+                <button class="tombol-warna" onclick="haloBro()">Anak Bungsu yang Dianggap Kuat</button>
+                <button class="tombol-warna" onclick="haloBro()">Drama Percintaan Yang Tak Kunjung Usai</button>
+                <button class="tombol-warna" onclick="haloBro()">Just Looking to My Eyes</button>
+            </div>
+        </div>
+
+        <div class="side-img"></div>
     </div>
 
     <script>
         function haloBro() {
-            let audio = new Audio("https://www.myinstants.com/media/sounds/anime-wow-sound-effect.mp3");
-            audio.play()
-                .then(() => alert("Kepencet ya bro? aowkaowkao"))
-                .catch(err => alert("Suara diblokir browser"));
+            alert("Lu semua mirip Hitler");
         }
     </script>
 
